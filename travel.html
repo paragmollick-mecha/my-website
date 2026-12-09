@@ -525,6 +525,40 @@
   <h3 class="tour-group-title national"><i class="fas fa-location-dot" aria-hidden="true"></i>Domestic Tours</h3>
   <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(300px, calc((100% - 2rem) / 2)), 1fr)); gap: 2rem; align-items: start;">
     <div class="card">
+      <div id="saintmartin-block" class="city-slider-block">
+        <div id="saintmartin-slider" class="slider-wrapper">
+          <img src="saintmartin1.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+          <img src="saintmartin2.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+          <img src="saintmartin3.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+          <img src="saintmartin4.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+          <img src="saintmartin5.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+          <img src="saintmartin6.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+          <img src="saintmartin7.jpg" alt="Saint Martin's Island" loading="lazy" decoding="async">
+        </div>
+        <div id="dots-saintmartin" class="slider-dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+
+      <h3 class="country-title"><svg class="flag" viewBox="0 0 1000 600" role="img" aria-label="Flag of Bangladesh"><rect width="1000" height="600" fill="#006A4E"/><circle cx="450" cy="300" r="200" fill="#F42A41"/></svg><span>Saint Martin's Island</span></h3>
+      <p class="card-text">
+        Saint Martin's Island is the only coral island in Bangladesh, a small island of about 8 square kilometres in the Bay of Bengal, some 9 kilometres off the southern tip of the Teknaf peninsula.
+        <span id="saintmartin-more-text" class="hidden">
+          Locally it is called Narikel Jinjira, "Coconut Island", for the coconut palms that line its shores. The beaches are scattered with coral and rocks, and the water around them is clear and turquoise, far bluer than on the mainland coast. A walk or cycle around the island takes a few hours, and at its southern end lies Chhera Dwip, a tiny islet that can be reached on foot at low tide. The island is reached by boat from Teknaf, and evenings there are known for calm sunsets and fresh seafood on the beach.
+        </span>
+      </p>
+      <button onclick="toggleMore('saintmartin-more-text', 'saintmartin-read-btn')" id="saintmartin-read-btn" type="button" class="read-toggle" aria-expanded="false">
+        See More
+      </button>
+    </div>
+
+    <div class="card">
       <div id="coxsbazar-block" class="city-slider-block">
         <div id="coxsbazar-slider" class="slider-wrapper">
           <img src="coxsbazar1.jpg" alt="Cox's Bazar" loading="lazy" decoding="async">
@@ -984,6 +1018,7 @@ function switchMalaysiaCity(city) {
 
 setupSlider('thailand-slider-bangkok', 'dots-bangkok');
 setupSlider('malaysia-slider-kl', 'mdots-kl');
+setupSlider('saintmartin-slider', 'dots-saintmartin');
 setupSlider('coxsbazar-slider', 'dots-coxsbazar');
 setupSlider('bandarban-slider', 'dots-bandarban');
 setupSlider('rangamati-slider', 'dots-rangamati');
